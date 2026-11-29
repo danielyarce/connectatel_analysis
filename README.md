@@ -24,3 +24,4 @@ Proyecto de finalización del sprint 7 del Bootcamp Análisis de Datos de Triple
 - Lo anterior indica, para futuras campañas, que el publico objetivo debería ser el de los adultos, y que si se piensa en crear varios planes según el público, el plan que mayor acogida podría tener es el de uso medio.
 
 - ## Ejecución 
+- Para acceder al Notebook, seguir la siguiente ruta: connectatel_analysis/notebooks/connectatel_analysis.ipynb
